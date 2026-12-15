@@ -1,0 +1,22 @@
+name = "hanya0723-temp-email"
+main = "src/worker.ts"
+compatibility_date = "2025-04-01"
+compatibility_flags = ["nodejs_compat"]
+keep_vars = true
+workers_dev = true
+routes = [{ pattern = "mail.hanya0723.dpdns.org", custom_domain = true }]
+
+[vars]
+DEFAULT_LANG = "zh"
+PREFIX = "tmp"
+DEFAULT_DOMAINS = ["hanya0723.dpdns.org"]
+DOMAINS = ["hanya0723.dpdns.org"]
+ENABLE_USER_CREATE_EMAIL = false
+ENABLE_USER_DELETE_EMAIL = false
+ENABLE_AUTO_REPLY = false
+FRONTEND_URL = "https://hanya0723.dpdns.org"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "hanya0723-temp-email"
+database_id = "a5795fa3-a46a-4442-ad60-fbbcfd237eaa"
