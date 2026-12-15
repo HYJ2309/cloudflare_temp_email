@@ -20,3 +20,5 @@ FRONTEND_URL = "https://hanya0723.dpdns.org"
 binding = "DB"
 database_name = "hanya0723-temp-email"
 database_id = "a5795fa3-a46a-4442-ad60-fbbcfd237eaa"
+
+# Workers Builds deployment for hanya0723.dpdns.org
